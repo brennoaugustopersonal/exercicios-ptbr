@@ -1,0 +1,23 @@
+{
+  "author": "Brenno Augusto de Oliveira Lima",
+  "description": "Dataset aberto de exercícios em português brasileiro (PT/EN), com grupo muscular, equipamento, padrão de movimento, nível e tags de biomecânica e dor.",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "exercicios",
+    "musculacao",
+    "fitness",
+    "dataset",
+    "pt-br",
+    "biomecanica"
+  ],
+  "license": "MIT",
+  "name": "exercicios-ptbr",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node scripts/validate.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
