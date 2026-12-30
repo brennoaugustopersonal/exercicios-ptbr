@@ -1,0 +1,2970 @@
+{
+  "$schema": "../schema/exercises.schema.json",
+  "version": "1.0.0",
+  "language": "pt-BR",
+  "license": "MIT",
+  "count": 116,
+  "exercises": [
+    {
+      "id": "supino-reto-com-barra",
+      "name_pt": "Supino reto com barra",
+      "name_en": "Barbell Bench Press",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior"
+      ],
+      "secondary_muscles": [
+        "tríceps",
+        "deltoide anterior"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "empurrar_horizontal",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "supino-inclinado-com-halteres",
+      "name_pt": "Supino inclinado com halteres",
+      "name_en": "Incline Dumbbell Bench Press",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior (porção clavicular)"
+      ],
+      "secondary_muscles": [
+        "tríceps",
+        "deltoide anterior"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "empurrar_horizontal",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "supino-declinado-com-barra",
+      "name_pt": "Supino declinado com barra",
+      "name_en": "Decline Barbell Bench Press",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior (porção esternal)"
+      ],
+      "secondary_muscles": [
+        "tríceps",
+        "deltoide anterior"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "empurrar_horizontal",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "crucifixo-com-halteres",
+      "name_pt": "Crucifixo com halteres",
+      "name_en": "Dumbbell Fly",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior"
+      ],
+      "secondary_muscles": [
+        "deltoide anterior",
+        "bíceps (cabeça longa)"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "aducao_horizontal",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_frontal",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "crossover-no-cabo",
+      "name_pt": "Crossover no cabo",
+      "name_en": "Cable Crossover",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior"
+      ],
+      "secondary_muscles": [
+        "deltoide anterior"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "aducao_horizontal",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_frontal",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "flexao-de-bracos",
+      "name_pt": "Flexão de braços",
+      "name_en": "Push-Up",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior"
+      ],
+      "secondary_muscles": [
+        "tríceps",
+        "deltoide anterior",
+        "core"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "empurrar_horizontal",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "supino-na-maquina",
+      "name_pt": "Supino na máquina",
+      "name_en": "Machine Chest Press",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior"
+      ],
+      "secondary_muscles": [
+        "tríceps",
+        "deltoide anterior"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "empurrar_horizontal",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "peck-deck",
+      "name_pt": "Peck deck (voador)",
+      "name_en": "Pec Deck Fly",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior"
+      ],
+      "secondary_muscles": [
+        "deltoide anterior"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "aducao_horizontal",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_frontal",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "flexao-inclinada",
+      "name_pt": "Flexão inclinada",
+      "name_en": "Incline Push-Up",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior"
+      ],
+      "secondary_muscles": [
+        "tríceps",
+        "deltoide anterior"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "empurrar_horizontal",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "flexao-declinada",
+      "name_pt": "Flexão declinada",
+      "name_en": "Decline Push-Up",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior (porção clavicular)"
+      ],
+      "secondary_muscles": [
+        "tríceps",
+        "deltoide anterior"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "empurrar_horizontal",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "pullover-com-halter",
+      "name_pt": "Pullover com halter",
+      "name_en": "Dumbbell Pullover",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior",
+        "grande dorsal"
+      ],
+      "secondary_muscles": [
+        "tríceps (cabeça longa)",
+        "serrátil anterior"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "extensao_ombro",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "supino-unilateral-no-cabo",
+      "name_pt": "Supino unilateral no cabo",
+      "name_en": "Single-Arm Cable Chest Press",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior"
+      ],
+      "secondary_muscles": [
+        "tríceps",
+        "deltoide anterior",
+        "oblíquos"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "empurrar_horizontal",
+      "level": "intermediario",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "multiarticular",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "barra-fixa-pronada",
+      "name_pt": "Barra fixa pronada",
+      "name_en": "Pull-Up",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal"
+      ],
+      "secondary_muscles": [
+        "bíceps",
+        "romboides",
+        "trapézio inferior"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "puxar_vertical",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "barra-fixa-supinada",
+      "name_pt": "Barra fixa supinada",
+      "name_en": "Chin-Up",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal",
+        "bíceps"
+      ],
+      "secondary_muscles": [
+        "braquial",
+        "romboides"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "puxar_vertical",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "remada-curvada-com-barra",
+      "name_pt": "Remada curvada com barra",
+      "name_en": "Barbell Bent-Over Row",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal",
+        "romboides",
+        "trapézio médio"
+      ],
+      "secondary_muscles": [
+        "bíceps",
+        "deltoide posterior",
+        "eretores da espinha"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "puxar_horizontal",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_lombar"
+      ]
+    },
+    {
+      "id": "remada-unilateral-com-halter",
+      "name_pt": "Remada unilateral com halter",
+      "name_en": "One-Arm Dumbbell Row",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal"
+      ],
+      "secondary_muscles": [
+        "romboides",
+        "bíceps",
+        "deltoide posterior"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "puxar_horizontal",
+      "level": "iniciante",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "multiarticular",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "remada-baixa-no-cabo",
+      "name_pt": "Remada baixa no cabo",
+      "name_en": "Seated Cable Row",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal",
+        "romboides"
+      ],
+      "secondary_muscles": [
+        "bíceps",
+        "trapézio médio"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "puxar_horizontal",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "puxada-alta-frontal",
+      "name_pt": "Puxada alta frontal",
+      "name_en": "Lat Pulldown",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal"
+      ],
+      "secondary_muscles": [
+        "bíceps",
+        "romboides"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "puxar_vertical",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "puxada-com-pegada-neutra",
+      "name_pt": "Puxada com pegada neutra",
+      "name_en": "Neutral-Grip Lat Pulldown",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal"
+      ],
+      "secondary_muscles": [
+        "braquial",
+        "bíceps"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "puxar_vertical",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "remada-cavalinho",
+      "name_pt": "Remada cavalinho",
+      "name_en": "T-Bar Row",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal",
+        "romboides"
+      ],
+      "secondary_muscles": [
+        "bíceps",
+        "trapézio médio",
+        "eretores da espinha"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "puxar_horizontal",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_lombar"
+      ]
+    },
+    {
+      "id": "remada-articulada-na-maquina",
+      "name_pt": "Remada articulada na máquina",
+      "name_en": "Chest-Supported Machine Row",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal",
+        "romboides"
+      ],
+      "secondary_muscles": [
+        "bíceps",
+        "deltoide posterior"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "puxar_horizontal",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "pulldown-com-bracos-estendidos",
+      "name_pt": "Pulldown com braços estendidos",
+      "name_en": "Straight-Arm Pulldown",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal"
+      ],
+      "secondary_muscles": [
+        "tríceps (cabeça longa)",
+        "core"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "extensao_ombro",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "remada-invertida",
+      "name_pt": "Remada invertida",
+      "name_en": "Inverted Row",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal",
+        "romboides"
+      ],
+      "secondary_muscles": [
+        "bíceps",
+        "deltoide posterior",
+        "core"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "puxar_horizontal",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "remada-unilateral-no-cabo",
+      "name_pt": "Remada unilateral no cabo",
+      "name_en": "Single-Arm Cable Row",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal"
+      ],
+      "secondary_muscles": [
+        "romboides",
+        "bíceps",
+        "oblíquos"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "puxar_horizontal",
+      "level": "iniciante",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "multiarticular",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "desenvolvimento-militar-com-barra",
+      "name_pt": "Desenvolvimento militar com barra",
+      "name_en": "Barbell Overhead Press",
+      "muscle_group": "ombros",
+      "primary_muscles": [
+        "deltoide anterior",
+        "deltoide medial"
+      ],
+      "secondary_muscles": [
+        "tríceps",
+        "trapézio superior",
+        "core"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "empurrar_vertical",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "carga_axial",
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "desenvolvimento-com-halteres-sentado",
+      "name_pt": "Desenvolvimento com halteres sentado",
+      "name_en": "Seated Dumbbell Shoulder Press",
+      "muscle_group": "ombros",
+      "primary_muscles": [
+        "deltoide anterior",
+        "deltoide medial"
+      ],
+      "secondary_muscles": [
+        "tríceps"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "empurrar_vertical",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "elevacao-lateral-com-halteres",
+      "name_pt": "Elevação lateral com halteres",
+      "name_en": "Dumbbell Lateral Raise",
+      "muscle_group": "ombros",
+      "primary_muscles": [
+        "deltoide medial"
+      ],
+      "secondary_muscles": [
+        "trapézio superior",
+        "supraespinal"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "abducao_ombro",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_frontal",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "elevacao-frontal-no-cabo",
+      "name_pt": "Elevação frontal no cabo",
+      "name_en": "Cable Front Raise",
+      "muscle_group": "ombros",
+      "primary_muscles": [
+        "deltoide anterior"
+      ],
+      "secondary_muscles": [
+        "peitoral maior (porção clavicular)"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "flexao_ombro",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "crucifixo-inverso-na-maquina",
+      "name_pt": "Crucifixo inverso na máquina",
+      "name_en": "Machine Reverse Fly",
+      "muscle_group": "ombros",
+      "primary_muscles": [
+        "deltoide posterior"
+      ],
+      "secondary_muscles": [
+        "romboides",
+        "trapézio médio"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "abducao_horizontal",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_frontal",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "remada-alta-com-barra",
+      "name_pt": "Remada alta com barra",
+      "name_en": "Barbell Upright Row",
+      "muscle_group": "ombros",
+      "primary_muscles": [
+        "deltoide medial",
+        "trapézio superior"
+      ],
+      "secondary_muscles": [
+        "bíceps"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "abducao_ombro",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_frontal",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "desenvolvimento-arnold",
+      "name_pt": "Desenvolvimento Arnold",
+      "name_en": "Arnold Press",
+      "muscle_group": "ombros",
+      "primary_muscles": [
+        "deltoide anterior",
+        "deltoide medial"
+      ],
+      "secondary_muscles": [
+        "tríceps"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "empurrar_vertical",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "elevacao-lateral-no-cabo",
+      "name_pt": "Elevação lateral no cabo",
+      "name_en": "Cable Lateral Raise",
+      "muscle_group": "ombros",
+      "primary_muscles": [
+        "deltoide medial"
+      ],
+      "secondary_muscles": [
+        "trapézio superior"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "abducao_ombro",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_frontal",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "desenvolvimento-na-maquina",
+      "name_pt": "Desenvolvimento na máquina",
+      "name_en": "Machine Shoulder Press",
+      "muscle_group": "ombros",
+      "primary_muscles": [
+        "deltoide anterior",
+        "deltoide medial"
+      ],
+      "secondary_muscles": [
+        "tríceps"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "empurrar_vertical",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "face-pull",
+      "name_pt": "Face pull",
+      "name_en": "Face Pull",
+      "muscle_group": "ombros",
+      "primary_muscles": [
+        "deltoide posterior",
+        "manguito rotador"
+      ],
+      "secondary_muscles": [
+        "romboides",
+        "trapézio médio"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "abducao_horizontal",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_frontal",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "rotacao-externa-no-cabo",
+      "name_pt": "Rotação externa no cabo",
+      "name_en": "Cable External Rotation",
+      "muscle_group": "ombros",
+      "primary_muscles": [
+        "infraespinal",
+        "redondo menor"
+      ],
+      "secondary_muscles": [
+        "deltoide posterior"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "rotacao_externa",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_transverso",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "rosca-direta-com-barra",
+      "name_pt": "Rosca direta com barra",
+      "name_en": "Barbell Curl",
+      "muscle_group": "biceps",
+      "primary_muscles": [
+        "bíceps braquial"
+      ],
+      "secondary_muscles": [
+        "braquial",
+        "braquiorradial"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "flexao_cotovelo",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_punho"
+      ]
+    },
+    {
+      "id": "rosca-alternada-com-halteres",
+      "name_pt": "Rosca alternada com halteres",
+      "name_en": "Alternating Dumbbell Curl",
+      "muscle_group": "biceps",
+      "primary_muscles": [
+        "bíceps braquial"
+      ],
+      "secondary_muscles": [
+        "braquial"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "flexao_cotovelo",
+      "level": "iniciante",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "isolado",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "rosca-martelo",
+      "name_pt": "Rosca martelo",
+      "name_en": "Hammer Curl",
+      "muscle_group": "biceps",
+      "primary_muscles": [
+        "braquiorradial",
+        "bíceps braquial"
+      ],
+      "secondary_muscles": [
+        "braquial"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "flexao_cotovelo",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "rosca-scott",
+      "name_pt": "Rosca Scott",
+      "name_en": "Preacher Curl",
+      "muscle_group": "biceps",
+      "primary_muscles": [
+        "bíceps braquial (cabeça curta)"
+      ],
+      "secondary_muscles": [
+        "braquial"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "flexao_cotovelo",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_cotovelo"
+      ]
+    },
+    {
+      "id": "rosca-inclinada-com-halteres",
+      "name_pt": "Rosca inclinada com halteres",
+      "name_en": "Incline Dumbbell Curl",
+      "muscle_group": "biceps",
+      "primary_muscles": [
+        "bíceps braquial (cabeça longa)"
+      ],
+      "secondary_muscles": [
+        "braquial"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "flexao_cotovelo",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "rosca-no-cabo",
+      "name_pt": "Rosca no cabo",
+      "name_en": "Cable Curl",
+      "muscle_group": "biceps",
+      "primary_muscles": [
+        "bíceps braquial"
+      ],
+      "secondary_muscles": [
+        "braquial"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "flexao_cotovelo",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "rosca-concentrada",
+      "name_pt": "Rosca concentrada",
+      "name_en": "Concentration Curl",
+      "muscle_group": "biceps",
+      "primary_muscles": [
+        "bíceps braquial"
+      ],
+      "secondary_muscles": [
+        "braquial"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "flexao_cotovelo",
+      "level": "iniciante",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "isolado",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "rosca-inversa-com-barra",
+      "name_pt": "Rosca inversa com barra",
+      "name_en": "Reverse Barbell Curl",
+      "muscle_group": "biceps",
+      "primary_muscles": [
+        "braquiorradial"
+      ],
+      "secondary_muscles": [
+        "bíceps braquial",
+        "extensores do punho"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "flexao_cotovelo",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_punho"
+      ]
+    },
+    {
+      "id": "triceps-pulley-com-corda",
+      "name_pt": "Tríceps pulley com corda",
+      "name_en": "Rope Triceps Pushdown",
+      "muscle_group": "triceps",
+      "primary_muscles": [
+        "tríceps braquial"
+      ],
+      "secondary_muscles": [
+        "ancôneo"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "extensao_cotovelo",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "triceps-testa-com-barra-w",
+      "name_pt": "Tríceps testa com barra W",
+      "name_en": "EZ-Bar Skull Crusher",
+      "muscle_group": "triceps",
+      "primary_muscles": [
+        "tríceps braquial (cabeça longa)"
+      ],
+      "secondary_muscles": [
+        "ancôneo"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "extensao_cotovelo",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_cotovelo"
+      ]
+    },
+    {
+      "id": "triceps-frances-com-halter",
+      "name_pt": "Tríceps francês com halter",
+      "name_en": "Dumbbell French Press",
+      "muscle_group": "triceps",
+      "primary_muscles": [
+        "tríceps braquial (cabeça longa)"
+      ],
+      "secondary_muscles": [
+        "ancôneo"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "extensao_cotovelo",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_cotovelo"
+      ]
+    },
+    {
+      "id": "mergulho-nas-paralelas",
+      "name_pt": "Mergulho nas paralelas",
+      "name_en": "Parallel Bar Dip",
+      "muscle_group": "triceps",
+      "primary_muscles": [
+        "tríceps braquial",
+        "peitoral maior"
+      ],
+      "secondary_muscles": [
+        "deltoide anterior"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "empurrar_vertical",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "triceps-coice-no-cabo",
+      "name_pt": "Tríceps coice no cabo",
+      "name_en": "Cable Triceps Kickback",
+      "muscle_group": "triceps",
+      "primary_muscles": [
+        "tríceps braquial"
+      ],
+      "secondary_muscles": [
+        "ancôneo"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "extensao_cotovelo",
+      "level": "iniciante",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "isolado",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "supino-fechado",
+      "name_pt": "Supino fechado",
+      "name_en": "Close-Grip Bench Press",
+      "muscle_group": "triceps",
+      "primary_muscles": [
+        "tríceps braquial"
+      ],
+      "secondary_muscles": [
+        "peitoral maior",
+        "deltoide anterior"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "empurrar_horizontal",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "extensao-de-triceps-acima-da-cabeca-no-cabo",
+      "name_pt": "Extensão de tríceps acima da cabeça no cabo",
+      "name_en": "Overhead Cable Triceps Extension",
+      "muscle_group": "triceps",
+      "primary_muscles": [
+        "tríceps braquial (cabeça longa)"
+      ],
+      "secondary_muscles": [
+        "ancôneo"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "extensao_cotovelo",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "flexao-diamante",
+      "name_pt": "Flexão diamante",
+      "name_en": "Diamond Push-Up",
+      "muscle_group": "triceps",
+      "primary_muscles": [
+        "tríceps braquial"
+      ],
+      "secondary_muscles": [
+        "peitoral maior",
+        "deltoide anterior"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "empurrar_horizontal",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_punho"
+      ]
+    },
+    {
+      "id": "rosca-de-punho",
+      "name_pt": "Rosca de punho",
+      "name_en": "Wrist Curl",
+      "muscle_group": "antebracos",
+      "primary_muscles": [
+        "flexores do punho"
+      ],
+      "secondary_muscles": [
+        "flexores dos dedos"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "flexao_punho",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_punho"
+      ]
+    },
+    {
+      "id": "extensao-de-punho",
+      "name_pt": "Extensão de punho",
+      "name_en": "Reverse Wrist Curl",
+      "muscle_group": "antebracos",
+      "primary_muscles": [
+        "extensores do punho"
+      ],
+      "secondary_muscles": [
+        "braquiorradial"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "extensao_punho",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_punho"
+      ]
+    },
+    {
+      "id": "caminhada-do-fazendeiro",
+      "name_pt": "Caminhada do fazendeiro",
+      "name_en": "Farmer's Walk",
+      "muscle_group": "antebracos",
+      "primary_muscles": [
+        "flexores dos dedos (pegada)"
+      ],
+      "secondary_muscles": [
+        "trapézio superior",
+        "core",
+        "glúteo médio"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "locomocao",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "pronacao-e-supinacao-com-halter",
+      "name_pt": "Pronação e supinação com halter",
+      "name_en": "Dumbbell Pronation and Supination",
+      "muscle_group": "antebracos",
+      "primary_muscles": [
+        "pronador redondo",
+        "supinador"
+      ],
+      "secondary_muscles": [
+        "braquiorradial"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "rotacao",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_transverso",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "agachamento-livre-com-barra",
+      "name_pt": "Agachamento livre com barra",
+      "name_en": "Barbell Back Squat",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa",
+        "eretores da espinha",
+        "core"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "agachar",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "carga_axial",
+        "cuidado_joelho",
+        "cuidado_lombar"
+      ]
+    },
+    {
+      "id": "agachamento-frontal",
+      "name_pt": "Agachamento frontal",
+      "name_en": "Front Squat",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps"
+      ],
+      "secondary_muscles": [
+        "glúteo máximo",
+        "core",
+        "eretores torácicos"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "agachar",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "carga_axial",
+        "cuidado_joelho",
+        "cuidado_lombar"
+      ]
+    },
+    {
+      "id": "leg-press-45",
+      "name_pt": "Leg press 45°",
+      "name_en": "45-Degree Leg Press",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "agachar",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "hack-squat",
+      "name_pt": "Hack squat",
+      "name_en": "Hack Squat",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps"
+      ],
+      "secondary_muscles": [
+        "glúteo máximo"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "agachar",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "cadeira-extensora",
+      "name_pt": "Cadeira extensora",
+      "name_en": "Leg Extension",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps"
+      ],
+      "secondary_muscles": [],
+      "equipment": "maquina",
+      "movement_pattern": "extensao_joelho",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "agachamento-goblet",
+      "name_pt": "Agachamento goblet",
+      "name_en": "Goblet Squat",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "core",
+        "posterior de coxa"
+      ],
+      "equipment": "kettlebell",
+      "movement_pattern": "agachar",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "passada",
+      "name_pt": "Passada (avanço)",
+      "name_en": "Forward Lunge",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa",
+        "glúteo médio"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "passada",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "agachamento-bulgaro",
+      "name_pt": "Agachamento búlgaro",
+      "name_en": "Bulgarian Split Squat",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "glúteo médio",
+        "posterior de coxa"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "passada",
+      "level": "intermediario",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "multiarticular",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "subida-no-banco",
+      "name_pt": "Subida no banco (step-up)",
+      "name_en": "Step-Up",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "glúteo médio",
+        "posterior de coxa"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "passada",
+      "level": "iniciante",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "multiarticular",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "agachamento-no-smith",
+      "name_pt": "Agachamento no Smith",
+      "name_en": "Smith Machine Squat",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa"
+      ],
+      "equipment": "smith",
+      "movement_pattern": "agachar",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "sissy-squat",
+      "name_pt": "Sissy squat",
+      "name_en": "Sissy Squat",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps (reto femoral)"
+      ],
+      "secondary_muscles": [
+        "core"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "extensao_joelho",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "agachamento-sumo-com-kettlebell",
+      "name_pt": "Agachamento sumô com kettlebell",
+      "name_en": "Kettlebell Sumo Squat",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps",
+        "adutores"
+      ],
+      "secondary_muscles": [
+        "glúteo máximo"
+      ],
+      "equipment": "kettlebell",
+      "movement_pattern": "agachar",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "levantamento-terra-convencional",
+      "name_pt": "Levantamento terra convencional",
+      "name_en": "Conventional Deadlift",
+      "muscle_group": "posterior_coxa",
+      "primary_muscles": [
+        "glúteo máximo",
+        "posterior de coxa",
+        "eretores da espinha"
+      ],
+      "secondary_muscles": [
+        "quadríceps",
+        "trapézio",
+        "pegada"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "dobradica_quadril",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta",
+        "dominante_de_quadril"
+      ],
+      "pain_consideration_tags": [
+        "carga_axial",
+        "cuidado_lombar"
+      ]
+    },
+    {
+      "id": "levantamento-terra-romeno",
+      "name_pt": "Levantamento terra romeno",
+      "name_en": "Romanian Deadlift",
+      "muscle_group": "posterior_coxa",
+      "primary_muscles": [
+        "posterior de coxa",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "eretores da espinha",
+        "pegada"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "dobradica_quadril",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta",
+        "dominante_de_quadril"
+      ],
+      "pain_consideration_tags": [
+        "carga_axial",
+        "cuidado_lombar"
+      ]
+    },
+    {
+      "id": "stiff-com-halteres",
+      "name_pt": "Stiff com halteres",
+      "name_en": "Dumbbell Stiff-Leg Deadlift",
+      "muscle_group": "posterior_coxa",
+      "primary_muscles": [
+        "posterior de coxa"
+      ],
+      "secondary_muscles": [
+        "glúteo máximo",
+        "eretores da espinha"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "dobradica_quadril",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta",
+        "dominante_de_quadril"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_lombar"
+      ]
+    },
+    {
+      "id": "mesa-flexora",
+      "name_pt": "Mesa flexora",
+      "name_en": "Lying Leg Curl",
+      "muscle_group": "posterior_coxa",
+      "primary_muscles": [
+        "posterior de coxa"
+      ],
+      "secondary_muscles": [
+        "gastrocnêmio"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "flexao_joelho",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "cadeira-flexora",
+      "name_pt": "Cadeira flexora",
+      "name_en": "Seated Leg Curl",
+      "muscle_group": "posterior_coxa",
+      "primary_muscles": [
+        "posterior de coxa"
+      ],
+      "secondary_muscles": [
+        "gastrocnêmio"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "flexao_joelho",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "flexao-nordica-assistida",
+      "name_pt": "Flexão nórdica assistida",
+      "name_en": "Assisted Nordic Curl",
+      "muscle_group": "posterior_coxa",
+      "primary_muscles": [
+        "posterior de coxa"
+      ],
+      "secondary_muscles": [
+        "glúteo máximo",
+        "gastrocnêmio"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "flexao_joelho",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "elevacao-de-quadril-com-barra",
+      "name_pt": "Elevação de quadril com barra (hip thrust)",
+      "name_en": "Barbell Hip Thrust",
+      "muscle_group": "gluteos",
+      "primary_muscles": [
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa",
+        "quadríceps"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "dobradica_quadril",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta",
+        "dominante_de_quadril"
+      ],
+      "pain_consideration_tags": [
+        "carga_axial"
+      ]
+    },
+    {
+      "id": "elevacao-pelvica",
+      "name_pt": "Elevação pélvica",
+      "name_en": "Glute Bridge",
+      "muscle_group": "gluteos",
+      "primary_muscles": [
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa",
+        "core"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "dobradica_quadril",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_quadril"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "abducao-de-quadril-no-cabo",
+      "name_pt": "Abdução de quadril no cabo",
+      "name_en": "Cable Hip Abduction",
+      "muscle_group": "gluteos",
+      "primary_muscles": [
+        "glúteo médio"
+      ],
+      "secondary_muscles": [
+        "glúteo mínimo",
+        "tensor da fáscia lata"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "abducao_quadril",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_frontal",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "coice-de-gluteo-no-cabo",
+      "name_pt": "Coice de glúteo no cabo",
+      "name_en": "Cable Glute Kickback",
+      "muscle_group": "gluteos",
+      "primary_muscles": [
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "extensao_quadril",
+      "level": "iniciante",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "isolado",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "ponte-de-gluteo-unilateral",
+      "name_pt": "Ponte de glúteo unilateral",
+      "name_en": "Single-Leg Glute Bridge",
+      "muscle_group": "gluteos",
+      "primary_muscles": [
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa",
+        "core",
+        "glúteo médio"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "dobradica_quadril",
+      "level": "iniciante",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "multiarticular",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_quadril"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "good-morning",
+      "name_pt": "Good morning",
+      "name_en": "Good Morning",
+      "muscle_group": "posterior_coxa",
+      "primary_muscles": [
+        "posterior de coxa",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "eretores da espinha"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "dobradica_quadril",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta",
+        "dominante_de_quadril"
+      ],
+      "pain_consideration_tags": [
+        "carga_axial",
+        "cuidado_lombar"
+      ]
+    },
+    {
+      "id": "levantamento-terra-sumo",
+      "name_pt": "Levantamento terra sumô",
+      "name_en": "Sumo Deadlift",
+      "muscle_group": "gluteos",
+      "primary_muscles": [
+        "glúteo máximo",
+        "adutores",
+        "quadríceps"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa",
+        "eretores da espinha",
+        "pegada"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "dobradica_quadril",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta",
+        "dominante_de_quadril"
+      ],
+      "pain_consideration_tags": [
+        "carga_axial",
+        "cuidado_lombar"
+      ]
+    },
+    {
+      "id": "swing-com-kettlebell",
+      "name_pt": "Swing com kettlebell",
+      "name_en": "Kettlebell Swing",
+      "muscle_group": "gluteos",
+      "primary_muscles": [
+        "glúteo máximo",
+        "posterior de coxa"
+      ],
+      "secondary_muscles": [
+        "eretores da espinha",
+        "core",
+        "pegada"
+      ],
+      "equipment": "kettlebell",
+      "movement_pattern": "dobradica_quadril",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta",
+        "dominante_de_quadril"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "panturrilha-em-pe-na-maquina",
+      "name_pt": "Panturrilha em pé na máquina",
+      "name_en": "Standing Calf Raise",
+      "muscle_group": "panturrilhas",
+      "primary_muscles": [
+        "gastrocnêmio"
+      ],
+      "secondary_muscles": [
+        "sóleo"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "flexao_plantar",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "panturrilha-sentado",
+      "name_pt": "Panturrilha sentado",
+      "name_en": "Seated Calf Raise",
+      "muscle_group": "panturrilhas",
+      "primary_muscles": [
+        "sóleo"
+      ],
+      "secondary_muscles": [
+        "gastrocnêmio"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "flexao_plantar",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "panturrilha-no-leg-press",
+      "name_pt": "Panturrilha no leg press",
+      "name_en": "Leg Press Calf Raise",
+      "muscle_group": "panturrilhas",
+      "primary_muscles": [
+        "gastrocnêmio"
+      ],
+      "secondary_muscles": [
+        "sóleo"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "flexao_plantar",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "panturrilha-unilateral-com-halter",
+      "name_pt": "Panturrilha unilateral com halter",
+      "name_en": "Single-Leg Dumbbell Calf Raise",
+      "muscle_group": "panturrilhas",
+      "primary_muscles": [
+        "gastrocnêmio"
+      ],
+      "secondary_muscles": [
+        "sóleo"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "flexao_plantar",
+      "level": "iniciante",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "isolado",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "elevacao-tibial",
+      "name_pt": "Elevação tibial",
+      "name_en": "Tibialis Raise",
+      "muscle_group": "panturrilhas",
+      "primary_muscles": [
+        "tibial anterior"
+      ],
+      "secondary_muscles": [
+        "extensor longo dos dedos"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "dorsiflexao",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "prancha-frontal",
+      "name_pt": "Prancha frontal",
+      "name_en": "Front Plank",
+      "muscle_group": "abdomen",
+      "primary_muscles": [
+        "reto abdominal",
+        "transverso do abdome"
+      ],
+      "secondary_muscles": [
+        "oblíquos",
+        "glúteo máximo"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "anti_extensao",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "estabilidade_lombo_pelvica"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "prancha-lateral",
+      "name_pt": "Prancha lateral",
+      "name_en": "Side Plank",
+      "muscle_group": "abdomen",
+      "primary_muscles": [
+        "oblíquos",
+        "quadrado lombar"
+      ],
+      "secondary_muscles": [
+        "glúteo médio"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "anti_flexao_lateral",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_frontal",
+        "cadeia_cinetica_fechada",
+        "estabilidade_lombo_pelvica"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "abdominal-crunch-no-cabo",
+      "name_pt": "Abdominal crunch no cabo",
+      "name_en": "Cable Crunch",
+      "muscle_group": "abdomen",
+      "primary_muscles": [
+        "reto abdominal"
+      ],
+      "secondary_muscles": [
+        "oblíquos"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "flexao_tronco",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "elevacao-de-pernas-suspenso",
+      "name_pt": "Elevação de pernas suspenso",
+      "name_en": "Hanging Leg Raise",
+      "muscle_group": "abdomen",
+      "primary_muscles": [
+        "reto abdominal",
+        "flexores do quadril"
+      ],
+      "secondary_muscles": [
+        "oblíquos",
+        "pegada"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "flexao_quadril",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_lombar"
+      ]
+    },
+    {
+      "id": "dead-bug",
+      "name_pt": "Dead bug",
+      "name_en": "Dead Bug",
+      "muscle_group": "abdomen",
+      "primary_muscles": [
+        "transverso do abdome",
+        "reto abdominal"
+      ],
+      "secondary_muscles": [
+        "flexores do quadril"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "anti_extensao",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "estabilidade_lombo_pelvica"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "pallof-press",
+      "name_pt": "Pallof press",
+      "name_en": "Pallof Press",
+      "muscle_group": "abdomen",
+      "primary_muscles": [
+        "oblíquos",
+        "transverso do abdome"
+      ],
+      "secondary_muscles": [
+        "glúteo médio"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "anti_rotacao",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_transverso",
+        "cadeia_cinetica_aberta",
+        "estabilidade_lombo_pelvica"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "woodchop-no-cabo",
+      "name_pt": "Woodchop no cabo",
+      "name_en": "Cable Woodchop",
+      "muscle_group": "abdomen",
+      "primary_muscles": [
+        "oblíquos"
+      ],
+      "secondary_muscles": [
+        "reto abdominal",
+        "glúteo máximo"
+      ],
+      "equipment": "cabo",
+      "movement_pattern": "rotacao",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_transverso",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "abdominal-infra-no-banco",
+      "name_pt": "Abdominal infra no banco",
+      "name_en": "Bench Leg Raise",
+      "muscle_group": "abdomen",
+      "primary_muscles": [
+        "reto abdominal (porção inferior)",
+        "flexores do quadril"
+      ],
+      "secondary_muscles": [
+        "oblíquos"
+      ],
+      "equipment": "banco",
+      "movement_pattern": "flexao_quadril",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_lombar"
+      ]
+    },
+    {
+      "id": "hollow-hold",
+      "name_pt": "Hollow hold",
+      "name_en": "Hollow Hold",
+      "muscle_group": "abdomen",
+      "primary_muscles": [
+        "reto abdominal",
+        "transverso do abdome"
+      ],
+      "secondary_muscles": [
+        "flexores do quadril"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "anti_extensao",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "estabilidade_lombo_pelvica"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "mountain-climber",
+      "name_pt": "Mountain climber",
+      "name_en": "Mountain Climber",
+      "muscle_group": "abdomen",
+      "primary_muscles": [
+        "reto abdominal",
+        "flexores do quadril"
+      ],
+      "secondary_muscles": [
+        "deltoide anterior",
+        "quadríceps"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "locomocao",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "roda-abdominal",
+      "name_pt": "Roda abdominal (ab wheel)",
+      "name_en": "Ab Wheel Rollout",
+      "muscle_group": "abdomen",
+      "primary_muscles": [
+        "reto abdominal",
+        "transverso do abdome"
+      ],
+      "secondary_muscles": [
+        "grande dorsal",
+        "tríceps",
+        "flexores do quadril"
+      ],
+      "equipment": "roda_abdominal",
+      "movement_pattern": "anti_extensao",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta",
+        "estabilidade_lombo_pelvica"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_lombar"
+      ]
+    },
+    {
+      "id": "bird-dog",
+      "name_pt": "Bird dog",
+      "name_en": "Bird Dog",
+      "muscle_group": "lombar",
+      "primary_muscles": [
+        "eretores da espinha",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "core",
+        "deltoide posterior"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "anti_rotacao",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_transverso",
+        "cadeia_cinetica_fechada",
+        "estabilidade_lombo_pelvica"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "extensao-lombar-no-banco-romano",
+      "name_pt": "Extensão lombar no banco romano",
+      "name_en": "Roman Chair Back Extension",
+      "muscle_group": "lombar",
+      "primary_muscles": [
+        "eretores da espinha",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa"
+      ],
+      "equipment": "banco",
+      "movement_pattern": "extensao_tronco",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "superman",
+      "name_pt": "Superman",
+      "name_en": "Superman",
+      "muscle_group": "lombar",
+      "primary_muscles": [
+        "eretores da espinha"
+      ],
+      "secondary_muscles": [
+        "glúteo máximo",
+        "deltoide posterior"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "extensao_tronco",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "encolhimento-com-halteres",
+      "name_pt": "Encolhimento com halteres",
+      "name_en": "Dumbbell Shrug",
+      "muscle_group": "trapezio",
+      "primary_muscles": [
+        "trapézio superior"
+      ],
+      "secondary_muscles": [
+        "levantador da escápula",
+        "pegada"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "encolhimento",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "encolhimento-com-barra",
+      "name_pt": "Encolhimento com barra",
+      "name_en": "Barbell Shrug",
+      "muscle_group": "trapezio",
+      "primary_muscles": [
+        "trapézio superior"
+      ],
+      "secondary_muscles": [
+        "levantador da escápula",
+        "pegada"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "encolhimento",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "aducao-de-quadril-na-maquina",
+      "name_pt": "Adução de quadril na máquina",
+      "name_en": "Machine Hip Adduction",
+      "muscle_group": "adutores",
+      "primary_muscles": [
+        "adutores do quadril"
+      ],
+      "secondary_muscles": [
+        "pectíneo"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "aducao_quadril",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_frontal",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "abducao-de-quadril-na-maquina",
+      "name_pt": "Abdução de quadril na máquina",
+      "name_en": "Machine Hip Abduction",
+      "muscle_group": "abdutores",
+      "primary_muscles": [
+        "glúteo médio"
+      ],
+      "secondary_muscles": [
+        "glúteo mínimo"
+      ],
+      "equipment": "maquina",
+      "movement_pattern": "abducao_quadril",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "isolado",
+        "bilateral",
+        "plano_frontal",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "prancha-de-copenhagen",
+      "name_pt": "Prancha de Copenhagen",
+      "name_en": "Copenhagen Plank",
+      "muscle_group": "adutores",
+      "primary_muscles": [
+        "adutores do quadril"
+      ],
+      "secondary_muscles": [
+        "oblíquos",
+        "quadrado lombar"
+      ],
+      "equipment": "banco",
+      "movement_pattern": "anti_flexao_lateral",
+      "level": "avancado",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "isolado",
+        "unilateral",
+        "plano_frontal",
+        "cadeia_cinetica_aberta",
+        "estabilidade_lombo_pelvica"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "burpee",
+      "name_pt": "Burpee",
+      "name_en": "Burpee",
+      "muscle_group": "corpo_inteiro",
+      "primary_muscles": [
+        "quadríceps",
+        "peitoral maior",
+        "core"
+      ],
+      "secondary_muscles": [
+        "glúteo máximo",
+        "tríceps",
+        "deltoide anterior"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "locomocao",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "thruster-com-halteres",
+      "name_pt": "Thruster com halteres",
+      "name_en": "Dumbbell Thruster",
+      "muscle_group": "corpo_inteiro",
+      "primary_muscles": [
+        "quadríceps",
+        "deltoide anterior"
+      ],
+      "secondary_muscles": [
+        "glúteo máximo",
+        "tríceps",
+        "core"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "agachar",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "clean-and-press-com-kettlebell",
+      "name_pt": "Clean and press com kettlebell",
+      "name_en": "Kettlebell Clean and Press",
+      "muscle_group": "corpo_inteiro",
+      "primary_muscles": [
+        "glúteo máximo",
+        "deltoide anterior"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa",
+        "tríceps",
+        "core",
+        "pegada"
+      ],
+      "equipment": "kettlebell",
+      "movement_pattern": "empurrar_vertical",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "turkish-get-up",
+      "name_pt": "Turkish get-up",
+      "name_en": "Turkish Get-Up",
+      "muscle_group": "corpo_inteiro",
+      "primary_muscles": [
+        "core",
+        "glúteo máximo",
+        "deltoide"
+      ],
+      "secondary_muscles": [
+        "quadríceps",
+        "oblíquos"
+      ],
+      "equipment": "kettlebell",
+      "movement_pattern": "locomocao",
+      "level": "avancado",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "multiarticular",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "corda-naval",
+      "name_pt": "Corda naval (battle ropes)",
+      "name_en": "Battle Ropes",
+      "muscle_group": "corpo_inteiro",
+      "primary_muscles": [
+        "deltoide anterior",
+        "core"
+      ],
+      "secondary_muscles": [
+        "grande dorsal",
+        "quadríceps"
+      ],
+      "equipment": "corda_naval",
+      "movement_pattern": "locomocao",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "remo-ergometro",
+      "name_pt": "Remo ergômetro",
+      "name_en": "Rowing Ergometer",
+      "muscle_group": "cardio",
+      "primary_muscles": [
+        "grande dorsal",
+        "quadríceps",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa",
+        "bíceps",
+        "core"
+      ],
+      "equipment": "ergometro",
+      "movement_pattern": "puxar_horizontal",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "bicicleta-ergometrica",
+      "name_pt": "Bicicleta ergométrica",
+      "name_en": "Stationary Bike",
+      "muscle_group": "cardio",
+      "primary_muscles": [
+        "quadríceps",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "posterior de coxa",
+        "panturrilhas"
+      ],
+      "equipment": "ergometro",
+      "movement_pattern": "locomocao",
+      "level": "iniciante",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "agachamento-com-salto",
+      "name_pt": "Agachamento com salto",
+      "name_en": "Jump Squat",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "panturrilhas",
+        "core"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "agachar",
+      "level": "intermediario",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_joelho"
+      ]
+    },
+    {
+      "id": "flexao-pliometrica",
+      "name_pt": "Flexão pliométrica",
+      "name_en": "Plyometric Push-Up",
+      "muscle_group": "peito",
+      "primary_muscles": [
+        "peitoral maior"
+      ],
+      "secondary_muscles": [
+        "tríceps",
+        "deltoide anterior",
+        "core"
+      ],
+      "equipment": "peso_corporal",
+      "movement_pattern": "empurrar_horizontal",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada"
+      ],
+      "pain_consideration_tags": [
+        "cuidado_ombro"
+      ]
+    },
+    {
+      "id": "remada-renegada",
+      "name_pt": "Remada renegada",
+      "name_en": "Renegade Row",
+      "muscle_group": "costas",
+      "primary_muscles": [
+        "grande dorsal",
+        "romboides"
+      ],
+      "secondary_muscles": [
+        "core",
+        "bíceps",
+        "deltoide anterior"
+      ],
+      "equipment": "halteres",
+      "movement_pattern": "puxar_horizontal",
+      "level": "avancado",
+      "unilateral": true,
+      "biomechanics_tags": [
+        "multiarticular",
+        "unilateral",
+        "plano_sagital",
+        "cadeia_cinetica_aberta"
+      ],
+      "pain_consideration_tags": []
+    },
+    {
+      "id": "agachamento-zercher",
+      "name_pt": "Agachamento Zercher",
+      "name_en": "Zercher Squat",
+      "muscle_group": "quadriceps",
+      "primary_muscles": [
+        "quadríceps",
+        "glúteo máximo"
+      ],
+      "secondary_muscles": [
+        "core",
+        "bíceps",
+        "eretores torácicos"
+      ],
+      "equipment": "barra",
+      "movement_pattern": "agachar",
+      "level": "avancado",
+      "unilateral": false,
+      "biomechanics_tags": [
+        "multiarticular",
+        "bilateral",
+        "plano_sagital",
+        "cadeia_cinetica_fechada",
+        "dominante_de_joelho"
+      ],
+      "pain_consideration_tags": [
+        "carga_axial",
+        "cuidado_joelho",
+        "cuidado_lombar"
+      ]
+    }
+  ]
+}
