@@ -1,0 +1,224 @@
+{
+  "$defs": {
+    "exercise": {
+      "additionalProperties": false,
+      "properties": {
+        "biomechanics_tags": {
+          "items": {
+            "enum": [
+              "multiarticular",
+              "isolado",
+              "unilateral",
+              "bilateral",
+              "plano_sagital",
+              "plano_frontal",
+              "plano_transverso",
+              "cadeia_cinetica_aberta",
+              "cadeia_cinetica_fechada",
+              "dominante_de_quadril",
+              "dominante_de_joelho",
+              "estabilidade_lombo_pelvica"
+            ],
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "equipment": {
+          "enum": [
+            "barra",
+            "halteres",
+            "maquina",
+            "cabo",
+            "peso_corporal",
+            "kettlebell",
+            "elastico",
+            "smith",
+            "banco",
+            "ergometro",
+            "roda_abdominal",
+            "corda_naval",
+            "bola",
+            "trx"
+          ],
+          "type": "string"
+        },
+        "id": {
+          "description": "Slug único, estável, derivado do nome em português sem acentos.",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "iniciante",
+            "intermediario",
+            "avancado"
+          ],
+          "type": "string"
+        },
+        "movement_pattern": {
+          "enum": [
+            "empurrar_horizontal",
+            "empurrar_vertical",
+            "puxar_horizontal",
+            "puxar_vertical",
+            "agachar",
+            "dobradica_quadril",
+            "passada",
+            "flexao_cotovelo",
+            "extensao_cotovelo",
+            "flexao_joelho",
+            "extensao_joelho",
+            "flexao_plantar",
+            "dorsiflexao",
+            "flexao_ombro",
+            "extensao_ombro",
+            "abducao_ombro",
+            "aducao_horizontal",
+            "abducao_horizontal",
+            "rotacao_externa",
+            "flexao_punho",
+            "extensao_punho",
+            "flexao_quadril",
+            "extensao_quadril",
+            "abducao_quadril",
+            "aducao_quadril",
+            "flexao_tronco",
+            "extensao_tronco",
+            "rotacao",
+            "anti_rotacao",
+            "anti_extensao",
+            "anti_flexao_lateral",
+            "encolhimento",
+            "locomocao"
+          ],
+          "type": "string"
+        },
+        "muscle_group": {
+          "enum": [
+            "peito",
+            "costas",
+            "ombros",
+            "biceps",
+            "triceps",
+            "antebracos",
+            "quadriceps",
+            "posterior_coxa",
+            "gluteos",
+            "panturrilhas",
+            "abdomen",
+            "lombar",
+            "trapezio",
+            "adutores",
+            "abdutores",
+            "corpo_inteiro",
+            "cardio"
+          ],
+          "type": "string"
+        },
+        "name_en": {
+          "minLength": 3,
+          "type": "string"
+        },
+        "name_pt": {
+          "minLength": 3,
+          "type": "string"
+        },
+        "pain_consideration_tags": {
+          "description": "Regiões que merecem atenção de carga/amplitude. Não é diagnóstico nem contraindicação médica.",
+          "items": {
+            "enum": [
+              "cuidado_ombro",
+              "cuidado_cotovelo",
+              "cuidado_punho",
+              "cuidado_lombar",
+              "cuidado_joelho",
+              "cuidado_quadril",
+              "cuidado_tornozelo",
+              "carga_axial",
+              "amplitude_controlada"
+            ],
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "primary_muscles": {
+          "items": {
+            "minLength": 2,
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "secondary_muscles": {
+          "items": {
+            "minLength": 2,
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "unilateral": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "name_pt",
+        "name_en",
+        "muscle_group",
+        "primary_muscles",
+        "secondary_muscles",
+        "equipment",
+        "movement_pattern",
+        "level",
+        "unilateral",
+        "biomechanics_tags",
+        "pain_consideration_tags"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://github.com/exercicios-ptbr/schema/exercises.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Dataset aberto de exercícios de musculação e condicionamento em português brasileiro, com nomes em inglês e tags de biomecânica e de cuidado com dor.",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "count": {
+      "minimum": 100,
+      "type": "integer"
+    },
+    "exercises": {
+      "items": {
+        "$ref": "#/$defs/exercise"
+      },
+      "minItems": 100,
+      "type": "array"
+    },
+    "language": {
+      "const": "pt-BR"
+    },
+    "license": {
+      "const": "MIT"
+    },
+    "version": {
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "version",
+    "language",
+    "license",
+    "count",
+    "exercises"
+  ],
+  "title": "Exercícios PT-BR — dataset",
+  "type": "object"
+}
